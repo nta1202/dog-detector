@@ -1,0 +1,747 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ex="http://example.org/dog#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#label">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#label"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Chihuahua_hasTailShape">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Đuôi cong hình cung</rdfs:label>
+    <rdfs:comment xml:lang="en">arched tail</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Chihuahua_hasTailShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#byte">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#byte"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Chihuahua_hasBodyShape">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Thân nhỏ và mảnh</rdfs:label>
+    <rdfs:comment xml:lang="en">tiny fragile body</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Chihuahua_hasBodyShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Chihuahua_hasLegType">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Chân ngắn mảnh</rdfs:label>
+    <rdfs:comment xml:lang="en">slender short legs</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Chihuahua_hasLegType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasShedding">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasShedding"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasShedding"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasShedding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Chihuahua_hasMuzzleType">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Mõm ngắn</rdfs:label>
+    <rdfs:comment xml:lang="en">short muzzle</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Chihuahua_hasMuzzleType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasEarShape">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasEarShape"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasEarShape"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasEarShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasHeadShape">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasHeadShape"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasHeadShape"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasHeadShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Chihuahua_hasHeadShape">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Đầu tròn dạng quả táo</rdfs:label>
+    <rdfs:comment xml:lang="en">apple-shaped head</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Chihuahua_hasHeadShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasChest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasChest"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasChest"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasChest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasEyeShape">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasEyeShape"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasEyeShape"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasEyeShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#base64Binary">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#base64Binary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Husky">
+    <rdf:type rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Husky Siberia</rdfs:label>
+    <rdfs:comment xml:lang="vi">Giống chó kéo xe tuyết nổi tiếng, mạnh mẽ và rất thân thiện.</rdfs:comment>
+    <ex:hasOrigin xml:lang="vi">Siberia</ex:hasOrigin>
+    <ex:hasHeight xml:lang="vi">50–60 cm</ex:hasHeight>
+    <ex:hasWeight xml:lang="vi">16–27 kg</ex:hasWeight>
+    <ex:hasLifespan xml:lang="vi">12–14 năm</ex:hasLifespan>
+    <ex:hasTemperament xml:lang="vi">Thân thiện, hiếu động</ex:hasTemperament>
+    <ex:hasEnergy xml:lang="vi">Rất cao</ex:hasEnergy>
+    <ex:hasTrainability xml:lang="vi">Trung bình</ex:hasTrainability>
+    <ex:hasFriendliness xml:lang="vi">Rất thân thiện</ex:hasFriendliness>
+    <ex:hasShedding xml:lang="vi">Rất nhiều</ex:hasShedding>
+    <ex:hasBarking xml:lang="vi">Ít</ex:hasBarking>
+    <ex:hasAppearance rdf:resource="http://example.org/dog#Husky_hasAppearance"/>
+    <ex:hasCoatType rdf:resource="http://example.org/dog#Husky_hasCoatType"/>
+    <ex:hasEyeColor rdf:resource="http://example.org/dog#Husky_hasEyeColor"/>
+    <ex:hasEyeColor2 rdf:resource="http://example.org/dog#Husky_hasEyeColor2"/>
+    <ex:hasBodyShape rdf:resource="http://example.org/dog#Husky_hasBodyShape"/>
+    <ex:hasTailShape rdf:resource="http://example.org/dog#Husky_hasTailShape"/>
+    <ex:hasEarShape rdf:resource="http://example.org/dog#Husky_hasEarShape"/>
+    <ex:hasLegType rdf:resource="http://example.org/dog#Husky_hasLegType"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#Husky"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#unsignedShort">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#unsignedShort"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#incompatibleWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#incompatibleWith"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#short">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#short"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Chihuahua_hasCoatType">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Lông ngắn mượt</rdfs:label>
+    <rdfs:comment xml:lang="en">short smooth coat</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Chihuahua_hasCoatType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#integer">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Husky_hasTailShape">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Đuôi dày cong tròn</rdfs:label>
+    <rdfs:comment xml:lang="en">bushy curled tail</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Husky_hasTailShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Dachshund">
+    <rdf:type rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Chó Xúc Xích (Dachshund)</rdfs:label>
+    <rdfs:comment xml:lang="vi">Giống chó săn có thân dài, chân rất ngắn, lanh lợi và trung thành.</rdfs:comment>
+    <ex:hasOrigin xml:lang="vi">Đức</ex:hasOrigin>
+    <ex:hasHeight xml:lang="vi">14–19 cm</ex:hasHeight>
+    <ex:hasWeight xml:lang="vi">7–15 kg</ex:hasWeight>
+    <ex:hasLifespan xml:lang="vi">12–16 năm</ex:hasLifespan>
+    <ex:hasTemperament xml:lang="vi">Vui vẻ, trung thành</ex:hasTemperament>
+    <ex:hasEnergy xml:lang="vi">Trung bình</ex:hasEnergy>
+    <ex:hasTrainability xml:lang="vi">Tương đối khó</ex:hasTrainability>
+    <ex:hasFriendliness xml:lang="vi">Thân thiện</ex:hasFriendliness>
+    <ex:hasShedding xml:lang="vi">Ít</ex:hasShedding>
+    <ex:hasBarking xml:lang="vi">Thỉnh thoảng</ex:hasBarking>
+    <ex:hasBodyShape rdf:resource="http://example.org/dog#Dachshund_hasBodyShape"/>
+    <ex:hasLegType rdf:resource="http://example.org/dog#Dachshund_hasLegType"/>
+    <ex:hasEarShape rdf:resource="http://example.org/dog#Dachshund_hasEarShape"/>
+    <ex:hasMuzzleType rdf:resource="http://example.org/dog#Dachshund_hasMuzzleType"/>
+    <ex:hasChest rdf:resource="http://example.org/dog#Dachshund_hasChest"/>
+    <ex:hasFrontLegShape rdf:resource="http://example.org/dog#Dachshund_hasFrontLegShape"/>
+    <ex:hasCoatType rdf:resource="http://example.org/dog#Dachshund_hasCoatType"/>
+    <ex:hasMuscle rdf:resource="http://example.org/dog#Dachshund_hasMuscle"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#Dachshund"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasBarking">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasBarking"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasBarking"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasBarking"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasAppearance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasAppearance"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasAppearance"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasAppearance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#int">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#time">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#time"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Husky_hasBodyShape">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Thân hình khỏe mạnh</rdfs:label>
+    <rdfs:comment xml:lang="en">athletic body</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Husky_hasBodyShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Dachshund_hasLegType">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Chân rất ngắn</rdfs:label>
+    <rdfs:comment xml:lang="en">very short legs</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Dachshund_hasLegType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Husky_hasEyeColor2">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Mắt hai màu</rdfs:label>
+    <rdfs:comment xml:lang="en">heterochromia eyes</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Husky_hasEyeColor2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasBodySize">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasBodySize"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasBodySize"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasBodySize"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Chihuahua_hasBodySize">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Kích thước rất nhỏ</rdfs:label>
+    <rdfs:comment xml:lang="en">very small size</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Chihuahua_hasBodySize"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#equivalentClass">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#equivalentClass"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Chihuahua">
+    <rdf:type rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Chihuahua</rdfs:label>
+    <rdfs:comment xml:lang="vi">Giống chó nhỏ nhất thế giới, lanh lợi, tình cảm và rất cảnh giác.</rdfs:comment>
+    <ex:hasOrigin xml:lang="vi">Mexico</ex:hasOrigin>
+    <ex:hasHeight xml:lang="vi">15–23 cm</ex:hasHeight>
+    <ex:hasWeight xml:lang="vi">1.5–3 kg</ex:hasWeight>
+    <ex:hasLifespan xml:lang="vi">12–20 năm</ex:hasLifespan>
+    <ex:hasTemperament xml:lang="vi">Tỉnh táo, thông minh</ex:hasTemperament>
+    <ex:hasEnergy xml:lang="vi">Trung bình</ex:hasEnergy>
+    <ex:hasTrainability xml:lang="vi">Khá dễ</ex:hasTrainability>
+    <ex:hasFriendliness xml:lang="vi">Thân thiện</ex:hasFriendliness>
+    <ex:hasShedding xml:lang="vi">Ít</ex:hasShedding>
+    <ex:hasBarking xml:lang="vi">Khá nhiều</ex:hasBarking>
+    <ex:hasEarShape rdf:resource="http://example.org/dog#Chihuahua_hasEarShape"/>
+    <ex:hasHeadShape rdf:resource="http://example.org/dog#Chihuahua_hasHeadShape"/>
+    <ex:hasMuzzleType rdf:resource="http://example.org/dog#Chihuahua_hasMuzzleType"/>
+    <ex:hasEyeShape rdf:resource="http://example.org/dog#Chihuahua_hasEyeShape"/>
+    <ex:hasBodyShape rdf:resource="http://example.org/dog#Chihuahua_hasBodyShape"/>
+    <ex:hasBodySize rdf:resource="http://example.org/dog#Chihuahua_hasBodySize"/>
+    <ex:hasTailShape rdf:resource="http://example.org/dog#Chihuahua_hasTailShape"/>
+    <ex:hasCoatType rdf:resource="http://example.org/dog#Chihuahua_hasCoatType"/>
+    <ex:hasLegType rdf:resource="http://example.org/dog#Chihuahua_hasLegType"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#Chihuahua"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasOrigin">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasOrigin"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasOrigin"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasOrigin"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Dachshund_hasChest">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Lồng ngực sâu</rdfs:label>
+    <rdfs:comment xml:lang="en">deep chest</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Dachshund_hasChest"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Husky_hasEyeColor">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Mắt xanh</rdfs:label>
+    <rdfs:comment xml:lang="en">blue eyes</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Husky_hasEyeColor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Husky_hasLegType">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Chân dài khỏe mạnh</rdfs:label>
+    <rdfs:comment xml:lang="en">strong legs</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Husky_hasLegType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#token">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#token"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasTrainability">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasTrainability"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasTrainability"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasTrainability"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasTemperament">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasTemperament"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasTemperament"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasTemperament"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasBodyShape">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasBodyShape"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasBodyShape"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasBodyShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#long">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#long"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasCoatType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasCoatType"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasCoatType"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasCoatType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#NCName">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#NCName"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasEyeColor2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasEyeColor2"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasEyeColor2"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasEyeColor2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#dateTime">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#date">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasTailShape">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasTailShape"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasTailShape"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasTailShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#Name">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#Name"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasMuscle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasMuscle"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasMuscle"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasMuscle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasFriendliness">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasFriendliness"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasFriendliness"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasFriendliness"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasLifespan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasLifespan"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasLifespan"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasLifespan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#domain">
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#domain"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasEnergy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasEnergy"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasEnergy"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasEnergy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Dachshund_hasBodyShape">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Thân dài đặc trưng</rdfs:label>
+    <rdfs:comment xml:lang="en">long elongated body</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Dachshund_hasBodyShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasLegType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasLegType"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasLegType"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasLegType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasMuzzleType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasMuzzleType"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasMuzzleType"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasMuzzleType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#unsignedLong">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#unsignedLong"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasFrontLegShape">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasFrontLegShape"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasFrontLegShape"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasFrontLegShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Trait">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/dog#Trait"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#Trait"/>
+    <owl:equivalentClass rdf:resource="http://example.org/dog#Trait"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Dachshund_hasMuscle">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Cơ thể săn chắc</rdfs:label>
+    <rdfs:comment xml:lang="en">muscular compact torso</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Dachshund_hasMuscle"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasEyeColor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasEyeColor"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasEyeColor"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasEyeColor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Husky_hasEarShape">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Tai nhọn dựng đứng</rdfs:label>
+    <rdfs:comment xml:lang="en">pointy erect ears</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Husky_hasEarShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#dateTimeStamp">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#dateTimeStamp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#unsignedByte">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#unsignedByte"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Dachshund_hasEarShape">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Tai dài rủ xuống</rdfs:label>
+    <rdfs:comment xml:lang="en">droopy long ears</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Dachshund_hasEarShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Dachshund_hasFrontLegShape">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Chân trước hơi cong</rdfs:label>
+    <rdfs:comment xml:lang="en">curved front legs</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Dachshund_hasFrontLegShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Husky_hasAppearance">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Ngoại hình giống chó sói</rdfs:label>
+    <rdfs:comment xml:lang="en">wolf-like appearance</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Husky_hasAppearance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#ObjectProperty">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#sameAs">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#sameAs"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#hexBinary">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#hexBinary"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasHeight">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasHeight"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasHeight"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasHeight"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Datatype">
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Nothing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/dog#Trait"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+    <owl:equivalentClass rdf:resource="http://www.w3.org/2002/07/owl#Nothing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#language">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#language"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#NMTOKEN">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#NMTOKEN"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#normalizedString">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#normalizedString"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#Literal">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#Literal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#DogBreed">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:subClassOf rdf:resource="http://example.org/dog#DogBreed"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#DogBreed"/>
+    <owl:equivalentClass rdf:resource="http://example.org/dog#DogBreed"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Husky_hasCoatType">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Bộ lông dày hai lớp</rdfs:label>
+    <rdfs:comment xml:lang="en">thick double coat</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Husky_hasCoatType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#hasWeight">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:domain rdf:resource="http://example.org/dog#DogBreed"/>
+    <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:equivalentProperty rdf:resource="http://example.org/dog#hasWeight"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/dog#hasWeight"/>
+    <owl:sameAs rdf:resource="http://example.org/dog#hasWeight"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Chihuahua_hasEarShape">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Tai lớn dựng đứng</rdfs:label>
+    <rdfs:comment xml:lang="en">large erect ears</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Chihuahua_hasEarShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Dachshund_hasCoatType">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Lông ngắn sát da</rdfs:label>
+    <rdfs:comment xml:lang="en">smooth short coat</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Dachshund_hasCoatType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#backwardCompatibleWith">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#backwardCompatibleWith"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Chihuahua_hasEyeShape">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Mắt tròn hơi lồi</rdfs:label>
+    <rdfs:comment xml:lang="en">bulging round eyes</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Chihuahua_hasEyeShape"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/dog#Dachshund_hasMuzzleType">
+    <rdf:type rdf:resource="http://example.org/dog#Trait"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdfs:label xml:lang="vi">Mõm dài</rdfs:label>
+    <rdfs:comment xml:lang="en">long muzzle</rdfs:comment>
+    <owl:sameAs rdf:resource="http://example.org/dog#Dachshund_hasMuzzleType"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#subPropertyOf">
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#subPropertyOf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#HTML">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#HTML"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#negativeInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#negativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#boolean">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#deprecated">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#deprecated"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#positiveInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#positiveInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#range">
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#range"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#double">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#priorVersion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#priorVersion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#string">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#isDefinedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#isDefinedBy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#nonPositiveInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#nonPositiveInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#unsignedInt">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#unsignedInt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#float">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#nonNegativeInteger"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#decimal">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#equivalentProperty">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#equivalentProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Thing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <owl:equivalentClass rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#XMLLiteral">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#XMLLiteral"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#DatatypeProperty">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#Class">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#comment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#comment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#AnnotationProperty">
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/1999/02/22-rdf-syntax-ns#type">
+    <owl:sameAs rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#type"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#subClassOf">
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#subClassOf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2000/01/rdf-schema#seeAlso">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2000/01/rdf-schema#seeAlso"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2001/XMLSchema#anyURI">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2002/07/owl#versionInfo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+    <owl:sameAs rdf:resource="http://www.w3.org/2002/07/owl#versionInfo"/>
+  </rdf:Description>
+</rdf:RDF>

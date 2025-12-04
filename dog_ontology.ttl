@@ -1,0 +1,817 @@
+@prefix ex: <http://example.org/dog#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Chihuahua a ex:DogBreed,
+        owl:Thing ;
+    rdfs:label "Chihuahua"@vi ;
+    ex:hasBarking "Khá nhiều"@vi ;
+    ex:hasBodyShape ex:Chihuahua_hasBodyShape ;
+    ex:hasBodySize ex:Chihuahua_hasBodySize ;
+    ex:hasCoatType ex:Chihuahua_hasCoatType ;
+    ex:hasEarShape ex:Chihuahua_hasEarShape ;
+    ex:hasEnergy "Trung bình"@vi ;
+    ex:hasEyeShape ex:Chihuahua_hasEyeShape ;
+    ex:hasFriendliness "Thân thiện"@vi ;
+    ex:hasHeadShape ex:Chihuahua_hasHeadShape ;
+    ex:hasHeight "15–23 cm"@vi ;
+    ex:hasLegType ex:Chihuahua_hasLegType ;
+    ex:hasLifespan "12–20 năm"@vi ;
+    ex:hasMuzzleType ex:Chihuahua_hasMuzzleType ;
+    ex:hasOrigin "Mexico"@vi ;
+    ex:hasShedding "Ít"@vi ;
+    ex:hasTailShape ex:Chihuahua_hasTailShape ;
+    ex:hasTemperament "Tỉnh táo, thông minh"@vi ;
+    ex:hasTrainability "Khá dễ"@vi ;
+    ex:hasWeight "1.5–3 kg"@vi ;
+    rdfs:comment "Giống chó nhỏ nhất thế giới, lanh lợi, tình cảm và rất cảnh giác."@vi ;
+    owl:sameAs ex:Chihuahua .
+
+ex:Dachshund a ex:DogBreed,
+        owl:Thing ;
+    rdfs:label "Chó Xúc Xích (Dachshund)"@vi ;
+    ex:hasBarking "Thỉnh thoảng"@vi ;
+    ex:hasBodyShape ex:Dachshund_hasBodyShape ;
+    ex:hasChest ex:Dachshund_hasChest ;
+    ex:hasCoatType ex:Dachshund_hasCoatType ;
+    ex:hasEarShape ex:Dachshund_hasEarShape ;
+    ex:hasEnergy "Trung bình"@vi ;
+    ex:hasFriendliness "Thân thiện"@vi ;
+    ex:hasFrontLegShape ex:Dachshund_hasFrontLegShape ;
+    ex:hasHeight "14–19 cm"@vi ;
+    ex:hasLegType ex:Dachshund_hasLegType ;
+    ex:hasLifespan "12–16 năm"@vi ;
+    ex:hasMuscle ex:Dachshund_hasMuscle ;
+    ex:hasMuzzleType ex:Dachshund_hasMuzzleType ;
+    ex:hasOrigin "Đức"@vi ;
+    ex:hasShedding "Ít"@vi ;
+    ex:hasTemperament "Vui vẻ, trung thành"@vi ;
+    ex:hasTrainability "Tương đối khó"@vi ;
+    ex:hasWeight "7–15 kg"@vi ;
+    rdfs:comment "Giống chó săn có thân dài, chân rất ngắn, lanh lợi và trung thành."@vi ;
+    owl:sameAs ex:Dachshund .
+
+ex:Husky a ex:DogBreed,
+        owl:Thing ;
+    rdfs:label "Husky Siberia"@vi ;
+    ex:hasAppearance ex:Husky_hasAppearance ;
+    ex:hasBarking "Ít"@vi ;
+    ex:hasBodyShape ex:Husky_hasBodyShape ;
+    ex:hasCoatType ex:Husky_hasCoatType ;
+    ex:hasEarShape ex:Husky_hasEarShape ;
+    ex:hasEnergy "Rất cao"@vi ;
+    ex:hasEyeColor ex:Husky_hasEyeColor ;
+    ex:hasEyeColor2 ex:Husky_hasEyeColor2 ;
+    ex:hasFriendliness "Rất thân thiện"@vi ;
+    ex:hasHeight "50–60 cm"@vi ;
+    ex:hasLegType ex:Husky_hasLegType ;
+    ex:hasLifespan "12–14 năm"@vi ;
+    ex:hasOrigin "Siberia"@vi ;
+    ex:hasShedding "Rất nhiều"@vi ;
+    ex:hasTailShape ex:Husky_hasTailShape ;
+    ex:hasTemperament "Thân thiện, hiếu động"@vi ;
+    ex:hasTrainability "Trung bình"@vi ;
+    ex:hasWeight "16–27 kg"@vi ;
+    rdfs:comment "Giống chó kéo xe tuyết nổi tiếng, mạnh mẽ và rất thân thiện."@vi ;
+    owl:sameAs ex:Husky .
+
+rdf:HTML a rdfs:Datatype ;
+    owl:sameAs rdf:HTML .
+
+rdf:PlainLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:PlainLiteral .
+
+rdf:XMLLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:XMLLiteral .
+
+rdf:langString a rdfs:Datatype ;
+    owl:sameAs rdf:langString .
+
+rdf:type owl:sameAs rdf:type .
+
+rdfs:Literal a rdfs:Datatype ;
+    owl:sameAs rdfs:Literal .
+
+rdfs:comment a owl:AnnotationProperty ;
+    owl:sameAs rdfs:comment .
+
+rdfs:domain owl:sameAs rdfs:domain .
+
+rdfs:isDefinedBy a owl:AnnotationProperty ;
+    owl:sameAs rdfs:isDefinedBy .
+
+rdfs:label a owl:AnnotationProperty ;
+    owl:sameAs rdfs:label .
+
+rdfs:range owl:sameAs rdfs:range .
+
+rdfs:seeAlso a owl:AnnotationProperty ;
+    owl:sameAs rdfs:seeAlso .
+
+rdfs:subClassOf owl:sameAs rdfs:subClassOf .
+
+rdfs:subPropertyOf owl:sameAs rdfs:subPropertyOf .
+
+xsd:NCName a rdfs:Datatype ;
+    owl:sameAs xsd:NCName .
+
+xsd:NMTOKEN a rdfs:Datatype ;
+    owl:sameAs xsd:NMTOKEN .
+
+xsd:Name a rdfs:Datatype ;
+    owl:sameAs xsd:Name .
+
+xsd:anyURI a rdfs:Datatype ;
+    owl:sameAs xsd:anyURI .
+
+xsd:base64Binary a rdfs:Datatype ;
+    owl:sameAs xsd:base64Binary .
+
+xsd:boolean a rdfs:Datatype ;
+    owl:sameAs xsd:boolean .
+
+xsd:byte a rdfs:Datatype ;
+    owl:sameAs xsd:byte .
+
+xsd:date a rdfs:Datatype ;
+    owl:sameAs xsd:date .
+
+xsd:dateTime a rdfs:Datatype ;
+    owl:sameAs xsd:dateTime .
+
+xsd:dateTimeStamp a rdfs:Datatype ;
+    owl:sameAs xsd:dateTimeStamp .
+
+xsd:decimal a rdfs:Datatype ;
+    owl:sameAs xsd:decimal .
+
+xsd:double a rdfs:Datatype ;
+    owl:sameAs xsd:double .
+
+xsd:float a rdfs:Datatype ;
+    owl:sameAs xsd:float .
+
+xsd:hexBinary a rdfs:Datatype ;
+    owl:sameAs xsd:hexBinary .
+
+xsd:int a rdfs:Datatype ;
+    owl:sameAs xsd:int .
+
+xsd:integer a rdfs:Datatype ;
+    owl:sameAs xsd:integer .
+
+xsd:language a rdfs:Datatype ;
+    owl:sameAs xsd:language .
+
+xsd:long a rdfs:Datatype ;
+    owl:sameAs xsd:long .
+
+xsd:negativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:negativeInteger .
+
+xsd:nonNegativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonNegativeInteger .
+
+xsd:nonPositiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonPositiveInteger .
+
+xsd:normalizedString a rdfs:Datatype ;
+    owl:sameAs xsd:normalizedString .
+
+xsd:positiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:positiveInteger .
+
+xsd:short a rdfs:Datatype ;
+    owl:sameAs xsd:short .
+
+xsd:time a rdfs:Datatype ;
+    owl:sameAs xsd:time .
+
+xsd:token a rdfs:Datatype ;
+    owl:sameAs xsd:token .
+
+xsd:unsignedByte a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedByte .
+
+xsd:unsignedInt a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedInt .
+
+xsd:unsignedLong a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedLong .
+
+xsd:unsignedShort a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedShort .
+
+owl:backwardCompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:backwardCompatibleWith .
+
+owl:deprecated a owl:AnnotationProperty ;
+    owl:sameAs owl:deprecated .
+
+owl:equivalentClass owl:sameAs owl:equivalentClass .
+
+owl:equivalentProperty owl:sameAs owl:equivalentProperty .
+
+owl:incompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:incompatibleWith .
+
+owl:priorVersion a owl:AnnotationProperty ;
+    owl:sameAs owl:priorVersion .
+
+owl:sameAs owl:sameAs owl:sameAs .
+
+owl:versionInfo a owl:AnnotationProperty ;
+    owl:sameAs owl:versionInfo .
+
+ex:Chihuahua_hasBodyShape a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Thân nhỏ và mảnh"@vi ;
+    rdfs:comment "tiny fragile body"@en ;
+    owl:sameAs ex:Chihuahua_hasBodyShape .
+
+ex:Chihuahua_hasBodySize a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Kích thước rất nhỏ"@vi ;
+    rdfs:comment "very small size"@en ;
+    owl:sameAs ex:Chihuahua_hasBodySize .
+
+ex:Chihuahua_hasCoatType a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Lông ngắn mượt"@vi ;
+    rdfs:comment "short smooth coat"@en ;
+    owl:sameAs ex:Chihuahua_hasCoatType .
+
+ex:Chihuahua_hasEarShape a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Tai lớn dựng đứng"@vi ;
+    rdfs:comment "large erect ears"@en ;
+    owl:sameAs ex:Chihuahua_hasEarShape .
+
+ex:Chihuahua_hasEyeShape a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Mắt tròn hơi lồi"@vi ;
+    rdfs:comment "bulging round eyes"@en ;
+    owl:sameAs ex:Chihuahua_hasEyeShape .
+
+ex:Chihuahua_hasHeadShape a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Đầu tròn dạng quả táo"@vi ;
+    rdfs:comment "apple-shaped head"@en ;
+    owl:sameAs ex:Chihuahua_hasHeadShape .
+
+ex:Chihuahua_hasLegType a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Chân ngắn mảnh"@vi ;
+    rdfs:comment "slender short legs"@en ;
+    owl:sameAs ex:Chihuahua_hasLegType .
+
+ex:Chihuahua_hasMuzzleType a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Mõm ngắn"@vi ;
+    rdfs:comment "short muzzle"@en ;
+    owl:sameAs ex:Chihuahua_hasMuzzleType .
+
+ex:Chihuahua_hasTailShape a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Đuôi cong hình cung"@vi ;
+    rdfs:comment "arched tail"@en ;
+    owl:sameAs ex:Chihuahua_hasTailShape .
+
+ex:Dachshund_hasBodyShape a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Thân dài đặc trưng"@vi ;
+    rdfs:comment "long elongated body"@en ;
+    owl:sameAs ex:Dachshund_hasBodyShape .
+
+ex:Dachshund_hasChest a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Lồng ngực sâu"@vi ;
+    rdfs:comment "deep chest"@en ;
+    owl:sameAs ex:Dachshund_hasChest .
+
+ex:Dachshund_hasCoatType a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Lông ngắn sát da"@vi ;
+    rdfs:comment "smooth short coat"@en ;
+    owl:sameAs ex:Dachshund_hasCoatType .
+
+ex:Dachshund_hasEarShape a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Tai dài rủ xuống"@vi ;
+    rdfs:comment "droopy long ears"@en ;
+    owl:sameAs ex:Dachshund_hasEarShape .
+
+ex:Dachshund_hasFrontLegShape a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Chân trước hơi cong"@vi ;
+    rdfs:comment "curved front legs"@en ;
+    owl:sameAs ex:Dachshund_hasFrontLegShape .
+
+ex:Dachshund_hasLegType a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Chân rất ngắn"@vi ;
+    rdfs:comment "very short legs"@en ;
+    owl:sameAs ex:Dachshund_hasLegType .
+
+ex:Dachshund_hasMuscle a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Cơ thể săn chắc"@vi ;
+    rdfs:comment "muscular compact torso"@en ;
+    owl:sameAs ex:Dachshund_hasMuscle .
+
+ex:Dachshund_hasMuzzleType a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Mõm dài"@vi ;
+    rdfs:comment "long muzzle"@en ;
+    owl:sameAs ex:Dachshund_hasMuzzleType .
+
+ex:Husky_hasAppearance a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Ngoại hình giống chó sói"@vi ;
+    rdfs:comment "wolf-like appearance"@en ;
+    owl:sameAs ex:Husky_hasAppearance .
+
+ex:Husky_hasBodyShape a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Thân hình khỏe mạnh"@vi ;
+    rdfs:comment "athletic body"@en ;
+    owl:sameAs ex:Husky_hasBodyShape .
+
+ex:Husky_hasCoatType a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Bộ lông dày hai lớp"@vi ;
+    rdfs:comment "thick double coat"@en ;
+    owl:sameAs ex:Husky_hasCoatType .
+
+ex:Husky_hasEarShape a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Tai nhọn dựng đứng"@vi ;
+    rdfs:comment "pointy erect ears"@en ;
+    owl:sameAs ex:Husky_hasEarShape .
+
+ex:Husky_hasEyeColor a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Mắt xanh"@vi ;
+    rdfs:comment "blue eyes"@en ;
+    owl:sameAs ex:Husky_hasEyeColor .
+
+ex:Husky_hasEyeColor2 a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Mắt hai màu"@vi ;
+    rdfs:comment "heterochromia eyes"@en ;
+    owl:sameAs ex:Husky_hasEyeColor2 .
+
+ex:Husky_hasLegType a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Chân dài khỏe mạnh"@vi ;
+    rdfs:comment "strong legs"@en ;
+    owl:sameAs ex:Husky_hasLegType .
+
+ex:Husky_hasTailShape a ex:Trait,
+        owl:Thing ;
+    rdfs:label "Đuôi dày cong tròn"@vi ;
+    rdfs:comment "bushy curled tail"@en ;
+    owl:sameAs ex:Husky_hasTailShape .
+
+"apple-shaped head"@en owl:sameAs "apple-shaped head"@en .
+
+"arched tail"@en owl:sameAs "arched tail"@en .
+
+"athletic body"@en owl:sameAs "athletic body"@en .
+
+"blue eyes"@en owl:sameAs "blue eyes"@en .
+
+"bulging round eyes"@en owl:sameAs "bulging round eyes"@en .
+
+"bushy curled tail"@en owl:sameAs "bushy curled tail"@en .
+
+"curved front legs"@en owl:sameAs "curved front legs"@en .
+
+"deep chest"@en owl:sameAs "deep chest"@en .
+
+"droopy long ears"@en owl:sameAs "droopy long ears"@en .
+
+"heterochromia eyes"@en owl:sameAs "heterochromia eyes"@en .
+
+"large erect ears"@en owl:sameAs "large erect ears"@en .
+
+"long elongated body"@en owl:sameAs "long elongated body"@en .
+
+"long muzzle"@en owl:sameAs "long muzzle"@en .
+
+"muscular compact torso"@en owl:sameAs "muscular compact torso"@en .
+
+"pointy erect ears"@en owl:sameAs "pointy erect ears"@en .
+
+"short muzzle"@en owl:sameAs "short muzzle"@en .
+
+"short smooth coat"@en owl:sameAs "short smooth coat"@en .
+
+"slender short legs"@en owl:sameAs "slender short legs"@en .
+
+"smooth short coat"@en owl:sameAs "smooth short coat"@en .
+
+"strong legs"@en owl:sameAs "strong legs"@en .
+
+"thick double coat"@en owl:sameAs "thick double coat"@en .
+
+"tiny fragile body"@en owl:sameAs "tiny fragile body"@en .
+
+"very short legs"@en owl:sameAs "very short legs"@en .
+
+"very small size"@en owl:sameAs "very small size"@en .
+
+"wolf-like appearance"@en owl:sameAs "wolf-like appearance"@en .
+
+"1.5–3 kg"@vi a xsd:string ;
+    owl:sameAs "1.5–3 kg"@vi .
+
+"12–14 năm"@vi a xsd:string ;
+    owl:sameAs "12–14 năm"@vi .
+
+"12–16 năm"@vi a xsd:string ;
+    owl:sameAs "12–16 năm"@vi .
+
+"12–20 năm"@vi a xsd:string ;
+    owl:sameAs "12–20 năm"@vi .
+
+"14–19 cm"@vi a xsd:string ;
+    owl:sameAs "14–19 cm"@vi .
+
+"15–23 cm"@vi a xsd:string ;
+    owl:sameAs "15–23 cm"@vi .
+
+"16–27 kg"@vi a xsd:string ;
+    owl:sameAs "16–27 kg"@vi .
+
+"50–60 cm"@vi a xsd:string ;
+    owl:sameAs "50–60 cm"@vi .
+
+"7–15 kg"@vi a xsd:string ;
+    owl:sameAs "7–15 kg"@vi .
+
+"Bộ lông dày hai lớp"@vi owl:sameAs "Bộ lông dày hai lớp"@vi .
+
+"Chihuahua"@vi owl:sameAs "Chihuahua"@vi .
+
+"Chân dài khỏe mạnh"@vi owl:sameAs "Chân dài khỏe mạnh"@vi .
+
+"Chân ngắn mảnh"@vi owl:sameAs "Chân ngắn mảnh"@vi .
+
+"Chân rất ngắn"@vi owl:sameAs "Chân rất ngắn"@vi .
+
+"Chân trước hơi cong"@vi owl:sameAs "Chân trước hơi cong"@vi .
+
+"Chó Xúc Xích (Dachshund)"@vi owl:sameAs "Chó Xúc Xích (Dachshund)"@vi .
+
+"Cơ thể săn chắc"@vi owl:sameAs "Cơ thể săn chắc"@vi .
+
+"Giống chó kéo xe tuyết nổi tiếng, mạnh mẽ và rất thân thiện."@vi owl:sameAs "Giống chó kéo xe tuyết nổi tiếng, mạnh mẽ và rất thân thiện."@vi .
+
+"Giống chó nhỏ nhất thế giới, lanh lợi, tình cảm và rất cảnh giác."@vi owl:sameAs "Giống chó nhỏ nhất thế giới, lanh lợi, tình cảm và rất cảnh giác."@vi .
+
+"Giống chó săn có thân dài, chân rất ngắn, lanh lợi và trung thành."@vi owl:sameAs "Giống chó săn có thân dài, chân rất ngắn, lanh lợi và trung thành."@vi .
+
+"Husky Siberia"@vi owl:sameAs "Husky Siberia"@vi .
+
+"Khá dễ"@vi a xsd:string ;
+    owl:sameAs "Khá dễ"@vi .
+
+"Khá nhiều"@vi a xsd:string ;
+    owl:sameAs "Khá nhiều"@vi .
+
+"Kích thước rất nhỏ"@vi owl:sameAs "Kích thước rất nhỏ"@vi .
+
+"Lông ngắn mượt"@vi owl:sameAs "Lông ngắn mượt"@vi .
+
+"Lông ngắn sát da"@vi owl:sameAs "Lông ngắn sát da"@vi .
+
+"Lồng ngực sâu"@vi owl:sameAs "Lồng ngực sâu"@vi .
+
+"Mexico"@vi a xsd:string ;
+    owl:sameAs "Mexico"@vi .
+
+"Mõm dài"@vi owl:sameAs "Mõm dài"@vi .
+
+"Mõm ngắn"@vi owl:sameAs "Mõm ngắn"@vi .
+
+"Mắt hai màu"@vi owl:sameAs "Mắt hai màu"@vi .
+
+"Mắt tròn hơi lồi"@vi owl:sameAs "Mắt tròn hơi lồi"@vi .
+
+"Mắt xanh"@vi owl:sameAs "Mắt xanh"@vi .
+
+"Ngoại hình giống chó sói"@vi owl:sameAs "Ngoại hình giống chó sói"@vi .
+
+"Rất cao"@vi a xsd:string ;
+    owl:sameAs "Rất cao"@vi .
+
+"Rất nhiều"@vi a xsd:string ;
+    owl:sameAs "Rất nhiều"@vi .
+
+"Rất thân thiện"@vi a xsd:string ;
+    owl:sameAs "Rất thân thiện"@vi .
+
+"Siberia"@vi a xsd:string ;
+    owl:sameAs "Siberia"@vi .
+
+"Tai dài rủ xuống"@vi owl:sameAs "Tai dài rủ xuống"@vi .
+
+"Tai lớn dựng đứng"@vi owl:sameAs "Tai lớn dựng đứng"@vi .
+
+"Tai nhọn dựng đứng"@vi owl:sameAs "Tai nhọn dựng đứng"@vi .
+
+"Thân dài đặc trưng"@vi owl:sameAs "Thân dài đặc trưng"@vi .
+
+"Thân hình khỏe mạnh"@vi owl:sameAs "Thân hình khỏe mạnh"@vi .
+
+"Thân nhỏ và mảnh"@vi owl:sameAs "Thân nhỏ và mảnh"@vi .
+
+"Thân thiện, hiếu động"@vi a xsd:string ;
+    owl:sameAs "Thân thiện, hiếu động"@vi .
+
+"Thỉnh thoảng"@vi a xsd:string ;
+    owl:sameAs "Thỉnh thoảng"@vi .
+
+"Tương đối khó"@vi a xsd:string ;
+    owl:sameAs "Tương đối khó"@vi .
+
+"Tỉnh táo, thông minh"@vi a xsd:string ;
+    owl:sameAs "Tỉnh táo, thông minh"@vi .
+
+"Vui vẻ, trung thành"@vi a xsd:string ;
+    owl:sameAs "Vui vẻ, trung thành"@vi .
+
+"Đuôi cong hình cung"@vi owl:sameAs "Đuôi cong hình cung"@vi .
+
+"Đuôi dày cong tròn"@vi owl:sameAs "Đuôi dày cong tròn"@vi .
+
+"Đầu tròn dạng quả táo"@vi owl:sameAs "Đầu tròn dạng quả táo"@vi .
+
+"Đức"@vi a xsd:string ;
+    owl:sameAs "Đức"@vi .
+
+ex:hasAppearance a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasAppearance ;
+    owl:equivalentProperty ex:hasAppearance ;
+    owl:sameAs ex:hasAppearance .
+
+ex:hasBarking a owl:DatatypeProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasBarking ;
+    owl:equivalentProperty ex:hasBarking ;
+    owl:sameAs ex:hasBarking .
+
+ex:hasBodyShape a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasBodyShape ;
+    owl:equivalentProperty ex:hasBodyShape ;
+    owl:sameAs ex:hasBodyShape .
+
+ex:hasBodySize a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasBodySize ;
+    owl:equivalentProperty ex:hasBodySize ;
+    owl:sameAs ex:hasBodySize .
+
+ex:hasChest a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasChest ;
+    owl:equivalentProperty ex:hasChest ;
+    owl:sameAs ex:hasChest .
+
+ex:hasCoatType a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasCoatType ;
+    owl:equivalentProperty ex:hasCoatType ;
+    owl:sameAs ex:hasCoatType .
+
+ex:hasEarShape a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasEarShape ;
+    owl:equivalentProperty ex:hasEarShape ;
+    owl:sameAs ex:hasEarShape .
+
+ex:hasEnergy a owl:DatatypeProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasEnergy ;
+    owl:equivalentProperty ex:hasEnergy ;
+    owl:sameAs ex:hasEnergy .
+
+ex:hasEyeColor a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasEyeColor ;
+    owl:equivalentProperty ex:hasEyeColor ;
+    owl:sameAs ex:hasEyeColor .
+
+ex:hasEyeColor2 a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasEyeColor2 ;
+    owl:equivalentProperty ex:hasEyeColor2 ;
+    owl:sameAs ex:hasEyeColor2 .
+
+ex:hasEyeShape a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasEyeShape ;
+    owl:equivalentProperty ex:hasEyeShape ;
+    owl:sameAs ex:hasEyeShape .
+
+ex:hasFriendliness a owl:DatatypeProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasFriendliness ;
+    owl:equivalentProperty ex:hasFriendliness ;
+    owl:sameAs ex:hasFriendliness .
+
+ex:hasFrontLegShape a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasFrontLegShape ;
+    owl:equivalentProperty ex:hasFrontLegShape ;
+    owl:sameAs ex:hasFrontLegShape .
+
+ex:hasHeadShape a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasHeadShape ;
+    owl:equivalentProperty ex:hasHeadShape ;
+    owl:sameAs ex:hasHeadShape .
+
+ex:hasHeight a owl:DatatypeProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasHeight ;
+    owl:equivalentProperty ex:hasHeight ;
+    owl:sameAs ex:hasHeight .
+
+ex:hasLegType a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasLegType ;
+    owl:equivalentProperty ex:hasLegType ;
+    owl:sameAs ex:hasLegType .
+
+ex:hasLifespan a owl:DatatypeProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasLifespan ;
+    owl:equivalentProperty ex:hasLifespan ;
+    owl:sameAs ex:hasLifespan .
+
+ex:hasMuscle a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasMuscle ;
+    owl:equivalentProperty ex:hasMuscle ;
+    owl:sameAs ex:hasMuscle .
+
+ex:hasMuzzleType a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasMuzzleType ;
+    owl:equivalentProperty ex:hasMuzzleType ;
+    owl:sameAs ex:hasMuzzleType .
+
+ex:hasOrigin a owl:DatatypeProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasOrigin ;
+    owl:equivalentProperty ex:hasOrigin ;
+    owl:sameAs ex:hasOrigin .
+
+ex:hasShedding a owl:DatatypeProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasShedding ;
+    owl:equivalentProperty ex:hasShedding ;
+    owl:sameAs ex:hasShedding .
+
+ex:hasTailShape a owl:ObjectProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range ex:Trait,
+        owl:Thing ;
+    rdfs:subPropertyOf ex:hasTailShape ;
+    owl:equivalentProperty ex:hasTailShape ;
+    owl:sameAs ex:hasTailShape .
+
+ex:hasTemperament a owl:DatatypeProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasTemperament ;
+    owl:equivalentProperty ex:hasTemperament ;
+    owl:sameAs ex:hasTemperament .
+
+ex:hasTrainability a owl:DatatypeProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasTrainability ;
+    owl:equivalentProperty ex:hasTrainability ;
+    owl:sameAs ex:hasTrainability .
+
+ex:hasWeight a owl:DatatypeProperty ;
+    rdfs:domain ex:DogBreed,
+        owl:Thing ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ex:hasWeight ;
+    owl:equivalentProperty ex:hasWeight ;
+    owl:sameAs ex:hasWeight .
+
+owl:Nothing a owl:Class ;
+    rdfs:subClassOf ex:DogBreed,
+        ex:Trait,
+        owl:Nothing,
+        owl:Thing ;
+    owl:equivalentClass owl:Nothing ;
+    owl:sameAs owl:Nothing .
+
+"Thân thiện"@vi a xsd:string ;
+    owl:sameAs "Thân thiện"@vi .
+
+"Trung bình"@vi a xsd:string ;
+    owl:sameAs "Trung bình"@vi .
+
+"Ít"@vi a xsd:string ;
+    owl:sameAs "Ít"@vi .
+
+owl:Class owl:sameAs owl:Class .
+
+owl:AnnotationProperty owl:sameAs owl:AnnotationProperty .
+
+owl:DatatypeProperty owl:sameAs owl:DatatypeProperty .
+
+owl:ObjectProperty owl:sameAs owl:ObjectProperty .
+
+ex:DogBreed a owl:Class ;
+    rdfs:subClassOf ex:DogBreed,
+        owl:Thing ;
+    owl:equivalentClass ex:DogBreed ;
+    owl:sameAs ex:DogBreed .
+
+xsd:string a rdfs:Datatype ;
+    owl:sameAs xsd:string .
+
+rdfs:Datatype owl:sameAs rdfs:Datatype .
+
+ex:Trait a owl:Class ;
+    rdfs:subClassOf ex:Trait,
+        owl:Thing ;
+    owl:equivalentClass ex:Trait ;
+    owl:sameAs ex:Trait .
+
+owl:Thing a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    owl:equivalentClass owl:Thing ;
+    owl:sameAs owl:Thing .
+

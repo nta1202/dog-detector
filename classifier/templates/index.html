@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Dog Detector</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- ====================== CSS PREMIUM ====================== -->
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            background: #f5f7fb;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            border-radius: 18px;
+            padding: 28px;
+            width: 420px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .card-chart {
+            width: 480px;
+            display: none;
+        }
+
+        .card-kg {
+            width: 520px;
+        }
+
+        .title {
+            font-size: 26px;
+            font-weight: 600;
+            margin-bottom: 5px;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #607d8b;
+        }
+
+        .btn-analyze {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            background: #3498db;
+            color: white;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.25s;
+        }
+
+        .btn-analyze:hover {
+            background: #2a80ba;
+            transform: translateY(-2px);
+        }
+
+        .file-input {
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
+
+        .preview-img {
+            width: 100%;
+            margin-top: 15px;
+            border-radius: 14px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+        }
+
+        .result-box {
+            margin-top: 18px;
+            text-align: center;
+        }
+
+        .breed-name {
+            font-size: 24px;
+            color: #27ae60;
+            font-weight: 600;
+        }
+
+        .confidence {
+            color: #546e7a;
+            font-size: 15px;
+        }
+
+        .chat-explain .bubble {
+            background: #eef7ff;
+            padding: 18px;
+            border-radius: 14px;
+            border-left: 4px solid #3498db;
+            margin-top: 18px;
+        }
+
+        .kg-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .kg-table th {
+            width: 130px;
+            padding: 8px;
+            background: #eef2f5;
+            font-weight: 600;
+            color: #37474f;
+        }
+
+        .kg-table td {
+            padding: 8px;
+            color: #333;
+        }
+
+        .traits-list {
+            padding-left: 20px;
+        }
+
+        .trait-item {
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .trait-item strong {
+            display: inline;
+        }
+
+        .trait-match {
+            background: #27ae60;
+            color: white;
+            padding: 3px 6px;
+            border-radius: 6px;
+            font-size: 12px;
+        }
+
+        @media (max-width: 900px) {
+            .card {
+                width: 100%;
+            }
+        }
+
+        .warning-card {
+            margin-top: 15px;
+            padding: 14px 18px;
+            background: #FFF4E5;
+            border-left: 5px solid #FF9800;
+            border-radius: 10px;
+            font-size: 14px;
+            color: #4A3A00;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            display: flex;
+            gap: 10px;
+            animation: fadeIn 0.3s ease-out;
+        }
+
+        .warning-icon {
+            font-size: 22px;
+        }
+
+        .warning-text {
+            font-weight: 500;
+            line-height: 1.55;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(6px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- LEFT PANEL -->
+        <div class="card card-main">
+            <h2 class="title">🐶 AI Dog Detector 🧠</h2>
+            <p class="subtitle">Phân loại: Husky – Chihuahua – Dachshund</p>
+
+            <form method="post" enctype="multipart/form-data">
+                {% csrf_token %}
+                <input class="file-input" type="file" name="image" accept="image/*" required>
+                <button class="btn-analyze" type="submit">✨ Phân tích ảnh</button>
+            </form>
+
+            {% if image_url %}
+            <img src="{{ image_url }}" class="preview-img" />
+            {% endif %}
+
+            {% if result %}
+            <div class="result-box">
+                <div class="breed-name">{{ result }}</div>
+                <div class="confidence">Độ tin cậy: {{ confidence }}</div>
+            </div>
+            {% endif %}
+
+            {% if reasoning %}
+            <div class="chat-explain">
+                <div class="bubble">
+                    <h3>🧠 Giải thích dựa trên CLIP + KG</h3>
+
+                    <p>{{ reasoning|linebreaks }}</p>
+                </div>
+            </div>
+            {% endif %}
+
+            {% if explanation %}
+            <div class="chat-explain">
+                <div class="bubble">
+                    <h3>🧠 Giải thích dựa trên CLIP + KG</h3>
+                    <p>{{ explanation|linebreaks }}</p>
+                </div>
+            </div>
+            {% endif %}
+
+            {% if warning %}
+                <div class="warning-card">
+                    <div class="warning-icon">⚠️</div>
+                    <div class="warning-text">
+                        {{ warning|safe }}
+                    </div>
+                </div>
+            {% endif %}
+        </div>
+
+        <!-- CHART PANEL -->
+        <div class="card card-chart" id="chartCard">
+            <h3>👁️ Mô hình thấy gì trong ảnh?</h3>
+            <canvas id="featureChart"></canvas>
+        </div>
+
+        <!-- KG INFO PANEL -->
+        {% if breed_info %}
+        <div class="card card-kg" id="kgCard">
+            <h3>📚 Thông tin giống (từ KG)</h3>
+
+            <table class="kg-table">
+                <tr><th>Tên (VN)</th><td>  {{ breed_info.name_vi }}</td></tr>
+                <tr><th>Mô tả</th><td>  {{ breed_info.description_vi }}</td></tr>
+
+                <tr><th>Xuất xứ</th><td>  {{ breed_info.hasOrigin }}</td></tr>
+                <tr><th>Chiều cao</th><td>  {{ breed_info.hasHeight }}</td></tr>
+                <tr><th>Cân nặng</th><td>  {{ breed_info.hasWeight }}</td></tr>
+                <tr><th>Tuổi thọ</th><td>  {{ breed_info.hasLifespan }}</td></tr>
+
+                <tr><th>Tính cách</th><td>  {{ breed_info.hasTemperament }}</td></tr>
+                <tr><th>Năng lượng</th><td>  {{ breed_info.hasEnergy }}</td></tr>
+                <tr><th>Khả năng thuần hóa</th><td>  {{ breed_info.hasTrainability }}</td></tr>
+                <tr><th>Mức độ thân thiện</th><td>  {{ breed_info.hasFriendliness }}</td></tr>
+                <tr><th>Tình trạng rụng lông</th><td>  {{ breed_info.hasShedding }}</td></tr>
+                <tr><th>Mức độ sủa</th><td>  {{ breed_info.hasBarking }}</td></tr>
+
+                {% if breed_info.traits %}
+                <tr>
+                    <th>Đặc điểm</th>
+                    <td>
+                        <ul class="traits-list">
+                            {% for t in breed_info.traits %}
+                            <li class="trait-item">
+                                <strong>{{ t.property_vi }}</strong>: {{ t.value_vi }}
+
+                                {% if t.match %}
+                                <span class="trait-match">✔ match</span>
+                                {% endif %}
+                            </li>
+                            {% endfor %}
+                        </ul>
+                    </td>
+                </tr>
+                {% endif %}
+            </table>
+        </div>
+        {% endif %}
+    </div>
+
+    <!-- JS CHART SCRIPT -->
+    <script>
+        const featuresData = {{ features_json|default:"null"|safe }};
+
+        if (featuresData) {
+            document.getElementById("chartCard").style.display = "block";
+
+            const labels = Object.keys(featuresData);
+            const values = Object.values(featuresData);
+
+            const ctx = document.getElementById("featureChart").getContext("2d");
+
+            new Chart(ctx, {
+                type: "bar",
+                data: {
+                    labels: labels,
+                    datasets: [{
+                        data: values,
+                        backgroundColor: [
+                            "rgba(75, 192, 192, 0.7)",
+                            "rgba(255, 159, 64, 0.7)",
+                            "rgba(153, 102, 255, 0.7)",
+                            "rgba(54, 162, 235, 0.7)",
+                            "rgba(255, 99, 132, 0.7)",
+                            "rgba(255, 205, 86, 0.7)"
+                        ]
+                    }]
+                },
+                options: {
+                    indexAxis: "y",
+                    scales: { x: { beginAtZero: true, max: 100 } },
+                    plugins: { legend: { display: false } }
+                }
+            });
+        }
+    </script>
+</body>
+
+</html>
